@@ -1,0 +1,55 @@
+extracted_at,source,station,station_id,status,high,low,rain,gust,error
+2026-12-12T09:51:45+02:00,Wunderground,Arillas,IKERKIRA2,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Avliotes,IAVLIO1,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Acharavi,IPERIT4,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Gialos Karousadon,IKAROU2,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Loutses1,ILOUTS1,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Loutses Anapaftiria,ILOUTS2,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Kassiopi,IKASSI2,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Spartylas,ISPART11,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Sinies Porta,ISINIE3,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Old Sinies,INISSA6,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Ropa,IYANNA5,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Potamos,ICORFU29,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Laiki Agora,ICORFU22,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Kentro Kofineta,ICORFU20,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,1st Epal,ICORFU9,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Garitsa,ICORFU24,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Koulines,ICORFU28,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Kobitsi,IKOBIT2,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Perama,IGASTO3,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Kothoniki,IKALAF4,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Stavros,ISTAVR23,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Agios Georgios Argyr,ICORFU8,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Chlomos,ICHLOM1,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Perivoli,IARGYR6,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Sagiada,ISAYAD1,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Igoumenitsa,IIGOUM1,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Wunderground,Filothei Thesprot,IU0389U02,Offline,,,,,summary tables not on page
+2026-12-12T09:51:45+02:00,Meteoclub,Valaneio,,OK,12.9,9.3,12.0,33.8,
+2026-12-12T09:51:45+02:00,Meteociel,(entire source),,Error,,,,,"RetryError: HTTPSConnectionPool(host='www.meteociel.fr', port=443): Max retries exceeded with url: /temps-reel/obs_villes.php?code2=16641 (Caused by ResponseError('too many 429 error responses'))"
+2026-12-12T09:51:45+02:00,IonianWeather,Paxos,PAX-1,Incomplete,14.099,10.92,8.59999999999999,,missing: gust
+2026-12-12T09:51:45+02:00,IonianWeather,Auliotes,CRF-1,OK,14.541,10.917,0.7999999999999999,50.2416,
+2026-12-12T09:51:45+02:00,IonianWeather,Temploni,CRF-2,No data,,,,,no values found on page
+2026-12-12T09:51:45+02:00,IonianWeather,Korission Lake,CRF-3,OK,16.983,13.58,6.099999999999997,27.597600000000003,
+2026-12-12T09:51:45+02:00,IonianWeather,Corfu Town,CRF-4,Suspect,-1000.0,,16.799999999999994,18.3888,implausible: high=-1000.0; missing: low
+2026-12-12T09:51:45+02:00,Penteli,Gouvia,kerkyra,OK,14.8,12.5,11.0,27.4,
+2026-12-12T09:51:45+02:00,Penteli,Paxoi,paxoi,OK,15.0,12.5,13.2,29.0,
+2026-12-12T09:51:45+02:00,Penteli,Petaleia,petalia,OK,9.9,8.4,31.8,24.1,
+2026-12-12T09:51:45+02:00,Penteli,AcharaviEAA,acharavi,OK,14.8,12.6,14.2,32.2,
+2026-12-12T09:51:45+02:00,Penteli,MavroudiThesprot,igoumenitsa,OK,11.3,9.4,25.6,30.6,
+2026-12-12T09:51:45+02:00,Weathercloud,AgiosPanteleimonas,d7463552240,OK,12.9,11.8,18.8,,
+2026-12-12T09:51:45+02:00,Weathercloud,Kassiopi - Weathercloud,d4862620509,OK,24.1,17.2,0.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,Agni,d0774314531,OK,14.2,12.3,0.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,Nissaki,d7746504386,OK,16.2,12.4,12.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,Ypsos,d7550631437,OK,14.5,12.2,17.2,,
+2026-12-12T09:51:45+02:00,Weathercloud,Potamos - Weathercloud,d6992125691,OK,14.7,10.5,11.6,,
+2026-12-12T09:51:45+02:00,Weathercloud,Kothoniki - Weathercloud,d6245085291,OK,18.6,14.4,0.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,Perama - Weathercloud,d1871029033,OK,14.2,12.5,0.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,Gastouri,d1594180981,OK,14.6,11.9,4.4,,
+2026-12-12T09:51:45+02:00,Weathercloud,Milia Kynopiaston,d2603547554,OK,15.1,13.6,0.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,Agioi Deka,d5203070705,OK,13.9,11.5,0.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,Petriti,d4591805891,OK,15.8,12.9,15.2,,
+2026-12-12T09:51:45+02:00,Weathercloud,Vlachopoulatika Paxos,d1066173634,OK,14.8,12.1,0.0,,
+2026-12-12T09:51:45+02:00,Weathercloud,GraikoxoriThesprot,d3332581754,OK,14.0,11.6,24.8,,
+2026-12-12T09:51:45+02:00,Weathercloud,FiliatesThesprot,d0228718460,Offline,,,,,gauges did not load
